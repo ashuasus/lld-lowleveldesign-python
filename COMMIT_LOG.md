@@ -326,3 +326,6 @@
 | 2026-11-27 | `interviewquestions/couponappln/coupons/__init__.py` |
 | 2026-11-28 | `interviewquestions/couponappln/coupons/coupon_decorator.py` |
 | 2026-11-29 | `interviewquestions/couponappln/coupons/percentage_coupon_decorator.py` |
+| 2026-11-30 | `interviewquestions/couponappln/coupons/type_coupon_decorator.py` |
+| 2026-11-30 | `interviewquestions/couponappln/demo.py` |
+| 2026-11-30 | `interviewquestions/couponappln/product/__init__.py` |
