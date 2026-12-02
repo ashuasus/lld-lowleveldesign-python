@@ -1,4 +1,3 @@
-interviewquestions/couponappln/product/item1.py
 interviewquestions/couponappln/product/item2.py
 interviewquestions/couponappln/product/item3.py
 interviewquestions/couponappln/product/item4.py
