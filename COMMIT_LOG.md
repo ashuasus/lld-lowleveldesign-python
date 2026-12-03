@@ -330,3 +330,4 @@
 | 2026-11-30 | `interviewquestions/couponappln/demo.py` |
 | 2026-11-30 | `interviewquestions/couponappln/product/__init__.py` |
 | 2026-12-02 | `interviewquestions/couponappln/product/item1.py` |
+| 2026-12-03 | `interviewquestions/couponappln/product/item2.py` |
