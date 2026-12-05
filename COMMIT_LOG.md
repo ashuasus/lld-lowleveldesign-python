@@ -333,3 +333,5 @@
 | 2026-12-03 | `interviewquestions/couponappln/product/item2.py` |
 | 2026-12-04 | `interviewquestions/couponappln/product/item3.py` |
 | 2026-12-04 | `interviewquestions/couponappln/product/item4.py` |
+| 2026-12-05 | `interviewquestions/couponappln/product/product.py` |
+| 2026-12-05 | `interviewquestions/couponappln/product/product_type.py` |
