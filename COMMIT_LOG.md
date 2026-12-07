@@ -336,3 +336,5 @@
 | 2026-12-05 | `interviewquestions/couponappln/product/product.py` |
 | 2026-12-05 | `interviewquestions/couponappln/product/product_type.py` |
 | 2026-12-06 | `interviewquestions/couponappln/shopping_cart.py` |
+| 2026-12-07 | `interviewquestions/cricbuzz/Inning/__init__.py` |
+| 2026-12-07 | `interviewquestions/cricbuzz/Inning/ball_details.py` |

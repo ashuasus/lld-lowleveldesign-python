@@ -1,5 +1,3 @@
-interviewquestions/cricbuzz/Inning/__init__.py
-interviewquestions/cricbuzz/Inning/ball_details.py
 interviewquestions/cricbuzz/Inning/ball_type.py
 interviewquestions/cricbuzz/Inning/inning_details.py
 interviewquestions/cricbuzz/Inning/over_details.py
