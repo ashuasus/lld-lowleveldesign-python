@@ -1,6 +1,3 @@
-interviewquestions/cricbuzz/Inning/ball_type.py
-interviewquestions/cricbuzz/Inning/inning_details.py
-interviewquestions/cricbuzz/Inning/over_details.py
 interviewquestions/cricbuzz/Inning/run_type.py
 interviewquestions/cricbuzz/ScoreUpdater/__init__.py
 interviewquestions/cricbuzz/ScoreUpdater/batting_score_updater.py
