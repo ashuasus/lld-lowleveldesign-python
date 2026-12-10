@@ -341,3 +341,4 @@
 | 2026-12-08 | `interviewquestions/cricbuzz/Inning/ball_type.py` |
 | 2026-12-08 | `interviewquestions/cricbuzz/Inning/inning_details.py` |
 | 2026-12-08 | `interviewquestions/cricbuzz/Inning/over_details.py` |
+| 2026-12-10 | `interviewquestions/cricbuzz/Inning/run_type.py` |
