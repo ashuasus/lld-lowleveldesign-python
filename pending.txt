@@ -1,6 +1,3 @@
-interviewquestions/cricbuzz/ScoreUpdater/__init__.py
-interviewquestions/cricbuzz/ScoreUpdater/batting_score_updater.py
-interviewquestions/cricbuzz/ScoreUpdater/bowling_score_updater.py
 interviewquestions/cricbuzz/ScoreUpdater/score_updater_observer.py
 interviewquestions/cricbuzz/Team/Player/Score/__init__.py
 interviewquestions/cricbuzz/Team/Player/Score/batting_score_card.py

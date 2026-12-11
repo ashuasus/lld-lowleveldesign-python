@@ -342,3 +342,6 @@
 | 2026-12-08 | `interviewquestions/cricbuzz/Inning/inning_details.py` |
 | 2026-12-08 | `interviewquestions/cricbuzz/Inning/over_details.py` |
 | 2026-12-10 | `interviewquestions/cricbuzz/Inning/run_type.py` |
+| 2026-12-11 | `interviewquestions/cricbuzz/ScoreUpdater/__init__.py` |
+| 2026-12-11 | `interviewquestions/cricbuzz/ScoreUpdater/batting_score_updater.py` |
+| 2026-12-11 | `interviewquestions/cricbuzz/ScoreUpdater/bowling_score_updater.py` |
