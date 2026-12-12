@@ -345,3 +345,6 @@
 | 2026-12-11 | `interviewquestions/cricbuzz/ScoreUpdater/__init__.py` |
 | 2026-12-11 | `interviewquestions/cricbuzz/ScoreUpdater/batting_score_updater.py` |
 | 2026-12-11 | `interviewquestions/cricbuzz/ScoreUpdater/bowling_score_updater.py` |
+| 2026-12-12 | `interviewquestions/cricbuzz/ScoreUpdater/score_updater_observer.py` |
+| 2026-12-12 | `interviewquestions/cricbuzz/Team/Player/Score/__init__.py` |
+| 2026-12-12 | `interviewquestions/cricbuzz/Team/Player/Score/batting_score_card.py` |
