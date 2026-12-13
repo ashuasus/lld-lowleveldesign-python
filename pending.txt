@@ -1,6 +1,3 @@
-interviewquestions/cricbuzz/Team/Player/Score/bowling_score_card.py
-interviewquestions/cricbuzz/Team/Player/__init__.py
-interviewquestions/cricbuzz/Team/Player/person.py
 interviewquestions/cricbuzz/Team/Player/player_batting_controller.py
 interviewquestions/cricbuzz/Team/Player/player_bowling_controller.py
 interviewquestions/cricbuzz/Team/Player/player_details.py
