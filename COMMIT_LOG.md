@@ -351,3 +351,4 @@
 | 2026-12-13 | `interviewquestions/cricbuzz/Team/Player/Score/bowling_score_card.py` |
 | 2026-12-13 | `interviewquestions/cricbuzz/Team/Player/__init__.py` |
 | 2026-12-13 | `interviewquestions/cricbuzz/Team/Player/person.py` |
+| 2026-12-14 | `interviewquestions/cricbuzz/Team/Player/player_batting_controller.py` |

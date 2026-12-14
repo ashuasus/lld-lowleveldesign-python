@@ -1,4 +1,3 @@
-interviewquestions/cricbuzz/Team/Player/player_batting_controller.py
 interviewquestions/cricbuzz/Team/Player/player_bowling_controller.py
 interviewquestions/cricbuzz/Team/Player/player_details.py
 interviewquestions/cricbuzz/Team/Player/player_type.py
