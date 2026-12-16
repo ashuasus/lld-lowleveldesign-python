@@ -1,5 +1,3 @@
-interviewquestions/cricbuzz/Team/Player/player_type.py
-interviewquestions/cricbuzz/Team/__init__.py
 interviewquestions/cricbuzz/Team/team.py
 interviewquestions/cricbuzz/Team/wicket.py
 interviewquestions/cricbuzz/Team/wicket_type.py
