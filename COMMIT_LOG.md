@@ -359,3 +359,5 @@
 | 2026-12-16 | `interviewquestions/cricbuzz/Team/team.py` |
 | 2026-12-16 | `interviewquestions/cricbuzz/Team/wicket.py` |
 | 2026-12-16 | `interviewquestions/cricbuzz/Team/wicket_type.py` |
+| 2026-12-17 | `interviewquestions/cricbuzz/__init__.py` |
+| 2026-12-17 | `interviewquestions/cricbuzz/demo.py` |

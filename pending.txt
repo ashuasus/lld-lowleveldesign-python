@@ -1,5 +1,3 @@
-interviewquestions/cricbuzz/__init__.py
-interviewquestions/cricbuzz/demo.py
 interviewquestions/cricbuzz/match.py
 interviewquestions/cricbuzz/match_type.py
 interviewquestions/cricbuzz/one_day_match.py
