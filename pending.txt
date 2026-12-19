@@ -1,6 +1,3 @@
-interviewquestions/cricbuzz/t20_match.py
-interviewquestions/elevator/__init__.py
-interviewquestions/elevator/building.py
 interviewquestions/elevator/demo.py
 interviewquestions/elevator/door.py
 interviewquestions/elevator/elevator_car.py
