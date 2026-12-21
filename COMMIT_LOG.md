@@ -368,3 +368,4 @@
 | 2026-12-19 | `interviewquestions/elevator/__init__.py` |
 | 2026-12-19 | `interviewquestions/elevator/building.py` |
 | 2026-12-20 | `interviewquestions/elevator/demo.py` |
+| 2026-12-21 | `interviewquestions/elevator/door.py` |

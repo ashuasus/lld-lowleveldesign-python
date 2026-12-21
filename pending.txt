@@ -1,4 +1,3 @@
-interviewquestions/elevator/door.py
 interviewquestions/elevator/elevator_car.py
 interviewquestions/elevator/elevator_controller.py
 interviewquestions/elevator/elevator_scheduler.py
