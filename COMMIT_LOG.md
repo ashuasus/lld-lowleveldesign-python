@@ -373,3 +373,5 @@
 | 2026-12-22 | `interviewquestions/elevator/elevator_controller.py` |
 | 2026-12-23 | `interviewquestions/elevator/elevator_scheduler.py` |
 | 2026-12-23 | `interviewquestions/elevator/elevator_selection_strategy.py` |
+| 2026-12-24 | `interviewquestions/elevator/enums/__init__.py` |
+| 2026-12-24 | `interviewquestions/elevator/enums/door_state.py` |

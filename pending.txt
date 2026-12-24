@@ -1,5 +1,3 @@
-interviewquestions/elevator/enums/__init__.py
-interviewquestions/elevator/enums/door_state.py
 interviewquestions/elevator/enums/elevator_direction.py
 interviewquestions/elevator/external_button.py
 interviewquestions/elevator/external_dispatcher.py
