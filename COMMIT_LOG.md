@@ -379,3 +379,6 @@
 | 2026-12-25 | `interviewquestions/elevator/external_button.py` |
 | 2026-12-26 | `interviewquestions/elevator/external_dispatcher.py` |
 | 2026-12-26 | `interviewquestions/elevator/floor.py` |
+| 2026-12-27 | `interviewquestions/elevator/internal_button.py` |
+| 2026-12-27 | `interviewquestions/elevator/internal_dispatcher.py` |
+| 2026-12-27 | `interviewquestions/elevator/least_busy_strategy.py` |

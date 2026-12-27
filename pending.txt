@@ -1,6 +1,3 @@
-interviewquestions/elevator/internal_button.py
-interviewquestions/elevator/internal_dispatcher.py
-interviewquestions/elevator/least_busy_strategy.py
 interviewquestions/elevator/nearest_elevator_strategy.py
 interviewquestions/meetingscheduler/__init__.py
 interviewquestions/meetingscheduler/calendar.py
