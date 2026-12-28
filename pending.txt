@@ -1,5 +1,3 @@
-interviewquestions/elevator/nearest_elevator_strategy.py
-interviewquestions/meetingscheduler/__init__.py
 interviewquestions/meetingscheduler/calendar.py
 interviewquestions/meetingscheduler/demo.py
 interviewquestions/meetingscheduler/meeting.py
