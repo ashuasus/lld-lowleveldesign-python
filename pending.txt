@@ -1,6 +1,3 @@
-interviewquestions/meetingscheduler/demo.py
-interviewquestions/meetingscheduler/meeting.py
-interviewquestions/meetingscheduler/meeting_room.py
 interviewquestions/meetingscheduler/meeting_scheduler.py
 interviewquestions/meetingscheduler/notification.py
 interviewquestions/meetingscheduler/participant_response.py

@@ -385,3 +385,6 @@
 | 2026-12-28 | `interviewquestions/elevator/nearest_elevator_strategy.py` |
 | 2026-12-28 | `interviewquestions/meetingscheduler/__init__.py` |
 | 2026-12-29 | `interviewquestions/meetingscheduler/calendar.py` |
+| 2026-12-30 | `interviewquestions/meetingscheduler/demo.py` |
+| 2026-12-30 | `interviewquestions/meetingscheduler/meeting.py` |
+| 2026-12-30 | `interviewquestions/meetingscheduler/meeting_room.py` |
