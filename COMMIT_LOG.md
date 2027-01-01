@@ -391,3 +391,6 @@
 | 2026-12-31 | `interviewquestions/meetingscheduler/meeting_scheduler.py` |
 | 2026-12-31 | `interviewquestions/meetingscheduler/notification.py` |
 | 2026-12-31 | `interviewquestions/meetingscheduler/participant_response.py` |
+| 2027-01-01 | `interviewquestions/meetingscheduler/participant_type.py` |
+| 2027-01-01 | `interviewquestions/meetingscheduler/time_interval.py` |
+| 2027-01-01 | `interviewquestions/meetingscheduler/user.py` |

@@ -1,6 +1,3 @@
-interviewquestions/meetingscheduler/participant_type.py
-interviewquestions/meetingscheduler/time_interval.py
-interviewquestions/meetingscheduler/user.py
 interviewquestions/parking_lot/Entity/__init__.py
 interviewquestions/parking_lot/Entity/parking_spot.py
 interviewquestions/parking_lot/Entity/vehicle.py
