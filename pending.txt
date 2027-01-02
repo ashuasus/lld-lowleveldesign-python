@@ -1,5 +1,3 @@
-interviewquestions/parking_lot/Entity/__init__.py
-interviewquestions/parking_lot/Entity/parking_spot.py
 interviewquestions/parking_lot/Entity/vehicle.py
 interviewquestions/parking_lot/LookupStrategy/__init__.py
 interviewquestions/parking_lot/LookupStrategy/parking_spot_lookup_strategy.py
